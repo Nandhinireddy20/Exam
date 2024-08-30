@@ -1,0 +1,46 @@
+# Ignore user directories
+/AppData/
+/Application Data/
+/Cookies/
+/Local Settings/
+/My Documents/
+/NetHood/
+/PrintHood/
+/Recent/
+/SendTo/
+/Start Menu/
+/Templates/
+/Downloads/
+/Desktop/
+/Favorites/
+/Music/
+/Pictures/
+/Videos/
+/Documents/
+/Contacts/
+
+# Ignore system files
+NTUSER.DAT
+ntuser.dat.LOG1
+ntuser.dat.LOG2
+ntuser.ini
+
+# Ignore IDE files and directories
+/.vscode/
+/eclipse/
+/.idea/
+/.ipynb_checkpoints/
+/*.sublime-workspace
+/*.sublime-project
+
+# Ignore environment and dependency directories
+/env/
+/miniconda3/
+/node_modules/
+/.venv/
+/__pycache__/
+/*.pyc
+
+# Ignore specific files or directories
+*.log
+*.patch
