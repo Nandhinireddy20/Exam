@@ -5,6 +5,7 @@ def home():
 	if request.method == 'POST':
 		print("Form submitted successfully!")
 		print("Form Data:", request.form)
+		print("New feature")
 		return "Registration successful!"
 	return render_template('form.html')
 if __name__ == '__main__':
